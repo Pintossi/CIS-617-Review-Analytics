@@ -3,7 +3,7 @@
 **A text analytics report on 113 Google reviews.**
 CIS 617 final project, Park University. Samuele Pintossi, December 2026.
 
-The full analysis is in [`notebook/CIS617_Argosy_Review_Analytics.ipynb`](notebook/CIS617_Argosy_Review_Analytics.ipynb). Every number, table and chart in this report comes from that notebook's outputs.
+The full analysis is in CIS617 Argosy Review file. Every number, table and chart in this report comes from that notebook's outputs.
 
 ## Contents
 
